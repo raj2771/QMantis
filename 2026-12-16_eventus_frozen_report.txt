@@ -1,0 +1,54 @@
+QMANTIS DAILY PRE-MARKET OVERLAY | 2026-12-16 | eventus_frozen
+Window: 1Y Walk-Forward (197 IS / 48 OOS) | Step 1 Veto: OOS MSE >= 0.25 | Step 2 Gate: 54.0% (P_Up >= 0.54 LONG / <= 0.46 SHORT)
+
+============================================================================
+  [!] MACRO KILL-SWITCH ACTIVE -- SYSTEMIC REGIME DECOHERENCE ALERT
+  Universe Hard Veto Ratio: 18/28 (64.3% > 50.0% Threshold)
+  Desk Advisory: Cross-asset geometry is stressed. Book-level risk brake
+  takes precedence over single-ticker signals (Macro Override -> CASH).
+============================================================================
+
+QUICK BUCKET SUMMARY:
+  - PASS + LONG (0):           None
+  - PASS + SHORT (2):          MPWR, TSM
+  - PASS + CASH LOW CONF (8): AMD, ASX, AVGO, ENTG, INTC, MTSI, MU, QCOM
+  - HARD VETO (18):            ADI, ALAB, AMAT, ARM, ASML, CRDO, KLAC, LRCX, MCHP, MRVL, NVDA, NXPI, ON, STM, TER, TSEM, TXN, UMC
+
+QUANT ORTHOGONALITY CHECK (OOS MSE vs. Trailing 5-Day Volatility, Strict t-1):
+  - Cross-Sectional Spearman Corr: rho(OOS_MSE, ATR_5d%) = -0.03 | rho(OOS_MSE, RV_5d) = -0.03 (Median ATR_5d = 5.74%)
+  - Quiet Vetoes (HARD VETO w/ ATR_5d < Median): ADI, ASML, KLAC, MCHP, NVDA, NXPI, ON, STM, TXN, UMC
+  - High-Vol Passes (PASS w/ ATR_5d >= Median):  AMD, AVGO, ENTG, INTC, MPWR, MTSI, MU
+
+TICKER-BY-TICKER 2-STEP TABLE:
+Ticker   OOS_MSE  ATR5d%   RV5d% Step1_Gate   P(UP)  DirConf Macro_Adj_Action         Vol_Ortho                 
+------------------------------------------------------------------------------------------------------------------
+ADI       0.2502   4.13%   57.2% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+ALAB      0.2507   7.78%   79.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+AMAT      0.2621   6.27%   87.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+AMD       0.2455   6.81%   76.1% PASS        0.4998   50.02% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+ARM       0.2720   6.91%   73.4% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+ASML      0.2593   4.28%   61.1% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+ASX       0.2497   5.44%   54.2% PASS        0.5000   50.00% CASH (LOW CONF)          ALIGNED                   
+AVGO      0.2430   5.74%   56.3% PASS        0.4852   51.48% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+CRDO      0.2572   8.14%   80.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+ENTG      0.2491   7.31%   91.7% PASS        0.5111   51.11% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+INTC      0.2474   6.01%   78.7% PASS        0.5044   50.44% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+KLAC      0.2659   5.69%   68.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+LRCX      0.2687   5.74%   64.8% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+MCHP      0.2672   4.88%   76.1% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+MPWR      0.2472   5.78%   81.6% PASS        0.4576   54.24% CASH (MACRO KILL-SWITCH) ORTHOGONAL (High-Vol Pass)
+MRVL      0.2707   6.56%   63.5% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+MTSI      0.2495   6.25%   64.8% PASS        0.5000   50.00% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+MU        0.2456   8.26%   97.0% PASS        0.4926   50.74% CASH (LOW CONF)          ORTHOGONAL (High-Vol Pass)
+NVDA      0.3397   4.89%   54.5% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+NXPI      0.2555   4.56%   52.8% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+ON        0.2532   4.88%   62.9% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+QCOM      0.2500   4.94%   62.4% PASS        0.4987   50.13% CASH (LOW CONF)          ALIGNED                   
+STM       0.2500   4.79%   68.1% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+TER       0.2898   6.74%   87.5% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+TSEM      0.2503   6.99%   80.4% HARD VETO     N/A     N/A   CASH (HARD VETO)         ALIGNED                   
+TSM       0.2442   3.66%   44.2% PASS        0.4366   56.34% CASH (MACRO KILL-SWITCH) ALIGNED                   
+TXN       0.2502   4.57%   62.6% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+UMC       0.2627   4.61%   52.8% HARD VETO     N/A     N/A   CASH (HARD VETO)         ORTHOGONAL (Quiet Veto)   
+
+Note: P(UP) < 0.46 triggers SHORT; DirConf shows directional confidence (1 - P(UP) for SHORT, P(UP) for LONG). RV5d% and ATR5d% use strictly t-1 closes.
